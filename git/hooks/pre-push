@@ -2,8 +2,9 @@
 
 while read local_ref local_sha1 remote_ref remote_sha1
 do
-  if [[ "${remote_ref##refs/heads/}" = "master" ]]; then
-    echo "Do not push to master branch!!!"
+  branch="${remote_ref##refs/heads/}"
+  if [[ "$branch" = "main" || "$branch" = "master" ]]; then
+    echo "Do not push to $branch branch!!!"
     exit 1
   fi
 done
