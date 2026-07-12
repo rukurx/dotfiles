@@ -182,8 +182,8 @@ alias vgr='vagrant reload'  # 再起動
 # fzfの設定
 # -------------------------------------
 
-# Ctrl+j / Ctrl+k で候補を上下移動する(旧pecoと同じ操作感)
-export FZF_DEFAULT_OPTS='--bind ctrl-j:down,ctrl-k:up'
+# 入力欄を上に表示し(旧pecoと同じレイアウト)、Ctrl+j / Ctrl+k で候補を上下移動する
+export FZF_DEFAULT_OPTS='--layout=reverse --bind ctrl-j:down,ctrl-k:up'
 
 # インストール済みならキーバインドを有効化
 # Ctrl+R: 履歴検索 / Ctrl+T: ファイル検索 / Alt+C: ディレクトリ移動
