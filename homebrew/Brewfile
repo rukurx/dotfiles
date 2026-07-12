@@ -1,14 +1,18 @@
 tap "ngrok/ngrok"
 brew 'ansible'
 brew 'awscli'
+brew 'bat'
 brew 'direnv'
+brew 'fzf'
 brew 'gh'
 brew 'git'
 brew 'gnu-sed'
 brew "go"
 brew 'libyaml'
 brew 'jq'
+brew 'lazygit'
 brew "mas"
+brew 'mise'
 brew 'mysql'
 brew 'node'
 brew "nodebrew"
@@ -16,6 +20,7 @@ brew 'openssl'
 brew 'peco'
 brew 'python'
 brew 'readline'
+brew 'ripgrep'
 brew 'ruby-build'
 brew 'rbenv'
 brew 'ruby'
