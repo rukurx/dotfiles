@@ -11,7 +11,6 @@ macOS環境の設定ファイル(dotfiles)を管理するリポジトリ。
 | [git/](git/) | .gitconfig、.gitignore_global、git hooks |
 | [vim/](vim/) | .vimrc |
 | [iterm2/](iterm2/) | iTerm2の設定ファイル(plist) |
-| [peco/](peco/) | pecoのキーマップ設定 |
 | [eslint/](eslint/) | ESLintの設定 |
 | [bash/](bash/) | .bashrc、.bash_profile(現在はzshを使用) |
 | [sublimetext/](sublimetext/) | Sublime Text 3の設定(過去に使用) |
@@ -62,10 +61,6 @@ dotfiles.shに含まれていない設定は個別にリンクする。
 ```sh
 # gitのグローバルignore
 ln -s ~/workspace/rukurx/dotfiles/git/.gitignore_global ~/.gitignore_global
-
-# pecoのキーマップ
-mkdir -p ~/.peco
-ln -s ~/workspace/rukurx/dotfiles/peco/.peco/config.json ~/.peco/config.json
 ```
 
 ### 6. デフォルトシェルをzshにする
@@ -86,4 +81,3 @@ iTerm2の Settings → General → Settings で「Load preferences from a custom
 - [homebrew/README.md](homebrew/README.md) — Homebrewの基本操作
 - [zsh/README.md](zsh/README.md) — iTerm2のカラー設定など
 - [git/README.md](git/README.md) / [git/hooks/README.md](git/hooks/README.md)
-- [peco/README.md](peco/README.md)

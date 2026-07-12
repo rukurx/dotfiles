@@ -179,25 +179,17 @@ alias vgr='vagrant reload'  # 再起動
 
 
 # -------------------------------------
-# pecoの設定
+# fzfの設定
 # -------------------------------------
 
-# 履歴選択
-function peco-select-history() {
-    local tac
-    if which tac > /dev/null; then
-        tac="tac"
-    else
-        tac="tail -r"
-    fi
-    BUFFER=$(\history -n 1 | \
-        eval $tac | \
-        peco --query "$LBUFFER")
-    CURSOR=$#BUFFER
-    zle clear-screen
-}
-zle -N peco-select-history
-bindkey '^r' peco-select-history
+# Ctrl+j / Ctrl+k で候補を上下移動する(旧pecoと同じ操作感)
+export FZF_DEFAULT_OPTS='--bind ctrl-j:down,ctrl-k:up'
+
+# インストール済みならキーバインドを有効化
+# Ctrl+R: 履歴検索 / Ctrl+T: ファイル検索 / Alt+C: ディレクトリ移動
+if command -v fzf > /dev/null; then
+    eval "$(fzf --zsh)"
+fi
 
 # -------------------------------------
 # Rubyの設定
