@@ -217,8 +217,11 @@ bindkey '^r' peco-select-history
 # Pythonの設定
 # -------------------------------------
 export PYENV_ROOT="$HOME/.pyenv"
-export PATH="$PYENV_ROOT/bin:$PATH"
-eval "$(pyenv init --path)"
+# pyenvがインストールされている場合のみ初期化する
+if [[ -d "$PYENV_ROOT/bin" ]] || command -v pyenv >/dev/null; then
+  export PATH="$PYENV_ROOT/bin:$PATH"
+  eval "$(pyenv init --path)"
+fi
 
 # Pythonの仮想環境(.venvディレクトリ)をプロジェクトルート直下に作る
 export PIPENV_VENV_IN_PROJECT=true
