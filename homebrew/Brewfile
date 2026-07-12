@@ -1,9 +1,8 @@
-tap 'homebrew/bundle'
-tap "homebrew/services"
 tap "ngrok/ngrok"
 brew 'ansible'
 brew 'awscli'
 brew 'direnv'
+brew 'gh'
 brew 'git'
 brew 'gnu-sed'
 brew "go"
@@ -32,23 +31,21 @@ cask 'caffeine'
 cask 'clipy'
 #cask 'coteditor'
 #cask 'cyberduck'
-cask 'docker'
+cask 'docker-desktop'
 #cask 'dropbox'
 #cask 'evernote'
 cask "graphiql"
 cask 'google-chrome'
 #cask 'google-drive-file-stream'
 cask 'google-japanese-ime'
-cask 'hyperswitch'
+cask 'alt-tab' # hyperswitchの代替(開発終了のため)
 cask 'iterm2'
 cask 'karabiner-elements'
-cask 'kindle'
 #cask 'magican'
 cask 'mi'
 #cask 'mysqlworkbench'
 #cask 'sequel-pro'
 cask "ngrok"
-cask 'skitch'
 cask 'slack'
 #cask 'sublime-text'
 cask 'the-unarchiver'
@@ -58,5 +55,7 @@ cask 'trailer'
 cask 'visual-studio-code'
 #cask 'vivaldi'
 mas 'bear', id: 1091189122
+mas 'Kindle', id: 302584613
 mas 'LINE', id: 539883307
+mas 'Skitch', id: 425955336
 #mas 'Xcode', id: 497799835
