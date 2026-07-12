@@ -46,6 +46,7 @@ cask 'mi'
 #cask 'mysqlworkbench'
 #cask 'sequel-pro'
 cask "ngrok"
+cask 'shottr' # skitchの代替(2020年から更新停止のため)
 cask 'slack'
 #cask 'sublime-text'
 cask 'the-unarchiver'
@@ -57,5 +58,4 @@ cask 'visual-studio-code'
 mas 'bear', id: 1091189122
 mas 'Kindle', id: 302584613
 mas 'LINE', id: 539883307
-mas 'Skitch', id: 425955336
 #mas 'Xcode', id: 497799835
