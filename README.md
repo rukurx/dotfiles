@@ -15,7 +15,6 @@ macOS環境の設定ファイル(dotfiles)を管理するリポジトリ。
 | [eslint/](eslint/) | ESLintの設定 |
 | [bash/](bash/) | .bashrc、.bash_profile(現在はzshを使用) |
 | [sublimetext/](sublimetext/) | Sublime Text 3の設定(過去に使用) |
-| [atom/](atom/) | Atomのパッケージ一覧(開発終了のため未使用) |
 | [dotfiles.sh](dotfiles.sh) | シンボリックリンクを一括作成するスクリプト |
 
 ## 新しいMacでのセットアップ
