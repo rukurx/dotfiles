@@ -11,9 +11,6 @@ macOS環境の設定ファイル(dotfiles)を管理するリポジトリ。
 | [git/](git/) | .gitconfig、.gitignore_global、git hooks |
 | [vim/](vim/) | .vimrc |
 | [iterm2/](iterm2/) | iTerm2の設定ファイル(plist) |
-| [eslint/](eslint/) | ESLintの設定 |
-| [bash/](bash/) | .bashrc、.bash_profile(現在はzshを使用) |
-| [sublimetext/](sublimetext/) | Sublime Text 3の設定(過去に使用) |
 | [dotfiles.sh](dotfiles.sh) | シンボリックリンクを一括作成するスクリプト |
 
 ## 新しいMacでのセットアップ

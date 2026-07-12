@@ -168,16 +168,6 @@ alias g="git"
 # timeout
 alias timeout="gtimeout"
 
-## Vagrant
-alias vgv='vagrant version' # バージョン情報
-alias vgu='vagrant up'      # 起動
-alias vgh='vagrant halt'    # シャットダウン
-alias vgs='vagrant ssh'     # 接続する
-alias vgst='vagrant status' # 状態確認
-alias vgd='vagrant destroy' # 破棄する
-alias vgr='vagrant reload'  # 再起動
-
-
 # -------------------------------------
 # fzfの設定
 # -------------------------------------
@@ -193,18 +183,18 @@ if command -v fzf > /dev/null; then
 fi
 
 # -------------------------------------
-# Rubyの設定
+# miseの設定(Node/Rubyなどのバージョン管理)
 # -------------------------------------
-# rbenvのパスを通す
-#export PATH="$HOME/.rbenv/shims:$PATH"
+# インストール済みの場合のみ有効化する
+if command -v mise > /dev/null; then
+    eval "$(mise activate zsh)"
+fi
 
 # -------------------------------------
 # PHPの設定
 # -------------------------------------
 # composerのパスを通す
 # PATH=$PATH:~/local/bin:~/.composer/vendor/bin
-
-[[ -s "$HOME/.avn/bin/avn.sh" ]] && source "$HOME/.avn/bin/avn.sh" # load avn
 
 # -------------------------------------
 # Pythonの設定

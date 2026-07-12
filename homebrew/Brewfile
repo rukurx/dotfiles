@@ -15,13 +15,10 @@ brew "mas"
 brew 'mise'
 brew 'mysql'
 brew 'node'
-brew "nodebrew"
 brew 'openssl'
 brew 'python'
 brew 'readline'
 brew 'ripgrep'
-brew 'ruby-build'
-brew 'rbenv'
 brew 'ruby'
 brew 'tree'
 brew 'vim'
@@ -47,11 +44,8 @@ cask 'mi'
 cask "ngrok"
 cask 'shottr' # skitchの代替(2020年から更新停止のため)
 cask 'slack'
-#cask 'sublime-text'
 cask 'the-unarchiver'
 cask 'trailer'
-#cask 'vagrant'
-#cask 'virtualbox'
 cask 'visual-studio-code'
 #cask 'vivaldi'
 mas 'bear', id: 1091189122
